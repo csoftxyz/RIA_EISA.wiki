@@ -1,4 +1,5 @@
 # Simulation Tutorials: Step-by-Step for Each Script
+<img width="331" height="306" alt="image" src="https://github.com/user-attachments/assets/24abe111-ce88-42e6-b18d-c2ceea610128" />
 
 Welcome to the Simulation Tutorials page! This section walks you through how to run and understand each of the main scripts in the RIA_EISA repository (c1b.py, c2a.py, c3a1.py, c4a.py, and the validation script c5c.py). We'll keep it simple and step-by-step—like following a recipe to bake a cake—so even beginners can follow along. Each tutorial includes setup, running the code, what to expect, and tips for tweaking it.
 
