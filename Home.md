@@ -1,0 +1,84 @@
+# Welcome to the RIA_EISA Wiki!
+
+This wiki serves as a central hub for the RIA_EISA project, documenting the Extended Integrated Symmetry Algebra (EISA) with Recursive Info-Algebra (RIA) framework. Here, you'll find detailed explanations, development roadmaps, current status updates, and resources to contribute or reproduce our simulations. The project explores quantum field dynamics through an effective field theory (EFT) model, validated via PyTorch simulations, as detailed in the manuscript "Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics" (LaTeX source: 30.tex).
+
+## Project Overview
+
+RIA_EISA is an open-source repository implementing four PyTorch simulations to validate the EISA-RIA model for unifying quantum mechanics and general relativity aspects. Key features:
+- **EISA Framework**: A \(\mathbb{Z}_2\)-graded triple superalgebra encoding Standard Model symmetries, gravitational norms, and vacuum fluctuations.
+- **RIA Extension**: Recursive optimization using variational quantum circuits (VQCs) to minimize entropy and fidelity losses, enabling emergent dynamics.
+- **Simulations**: 
+  - c1b.py: Entropy stabilization (average reduction ~30.6%, std <1% across runs).
+  - c2a.py: Transient fluctuations with tuned GW frequencies (~10^{-16} Hz).
+  - c3a1.py: Particle spectra and hierarchies (~10^5).
+  - c4a.py: Cosmic evolution resolving Hubble tension.
+- **Applications**: Predicts observables like fractal masses (~1.618), CMB deviations, and multi-messenger signals for PTA/LISA.
+
+For quick start, see the [README.md](../README.md) in the main repository.
+
+## Roadmap
+
+### Phase 1: Core Implementation (Completed)
+- Develop and validate four PyTorch simulations (c1b.py to c4a.py).
+- Integrate EISA generators and RIA recursion.
+- Achieve key metrics: entropy reduction ~30.6%, GW tuning, mass hierarchies, Hubble resolution.
+
+### Phase 2: Extensions and Optimizations (In Progress)
+- Extend to 16x16 matrices for higher irreps.
+- Incorporate full-loop corrections to reduce uncertainties below 10%.
+- Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98).
+- Benchmark against string theory/LQG simulations (target 20% faster convergence).
+
+### Phase 3: Validation and Applications (Future)
+- Compare predictions with LISA/PTA data for GW validation.
+- Collaborate on lattice \(\mathcal{A}_{EISA}\) with Monte Carlo renormalization.
+- Explore IIT emergent metrics and collider anomalies (FCC integration).
+- Release v1.0 with open-source datasets and tutorials.
+
+Timeline: Phase 2 completion by Q4 2025; Phase 3 starts Q1 2026.
+
+## Current Status
+
+- **Version**: 0.1 (Alpha release).
+- **Last Update**: July 27, 2025.
+- **Build Status**: All simulations pass tests on Python 3.12 with PyTorch 2.0+.
+- **Issues**: 2 open (minor: floating-point precision in high-dim irreps; GW SNR nan artifact fixed via clamping).
+- **Contributions**: 3 PRs merged (e.g., SymPy verification in c5cs.py).
+- **Metrics**: Simulations reproducible with fixed seeds; uncertainties ~20-30% as per EFT limits.
+- **Validation**: Super-Jacobi residuals <4.06e-16; Bayesian evidence ~2.31 favoring RIA (see Figures 51 & 52 in manuscript).
+
+Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Milestones](https://github.com/csoftxyz/RIA_EISA/milestones).
+
+## Documentation
+
+### Getting Started
+1. Clone the repo: `git clone https://github.com/csoftxyz/RIA_EISA.git`
+2. Set up environment: See README.md for dependencies.
+3. Run a simulation: `python c1b.py` (outputs entropy/fidelity plots).
+
+### Detailed Guides
+- [EISA Algebra Basics](eisa_algebra.md): Explains superalgebra structure and generators.
+- [RIA Optimization](ria_optimization.md): VQC setup and loss minimization.
+- [Simulation Tutorials](simulations/): Step-by-step for each script (c1b.py etc.).
+- [Validation Code (c5cs.py)](validation.md): SymPy for Super-Jacobi and Bayesian analysis.
+
+### API Reference
+- Core functions: `project_to_psd()`, `von_neumann_entropy()`, `fidelity()` from c1b.py.
+- RNN model: `EnhancedRNNModel` from c2a.py.
+
+## Contributing
+
+We welcome contributions! Follow these steps:
+1. Fork the repo.
+2. Create a branch: `git checkout -b feature/new-sim`.
+3. Commit changes: `git commit -m "Add higher-dim extension"`.
+4. Push and open a PR.
+
+Code of Conduct: Adhere to open-source ethics; no conflicts of interest.
+
+## Contact
+
+For queries: csoft@hotmail.com (Weitong Hu).  
+Join discussions on [Issues](https://github.com/csoftxyz/RIA_EISA/issues) or email authors.
+
+This wiki is collaboratively editable—help improve it!
