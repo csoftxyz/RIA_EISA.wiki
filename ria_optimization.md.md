@@ -1,4 +1,5 @@
 # RIA Optimization: VQC Setup and Loss Minimization
+<img width="382" height="440" alt="image" src="https://github.com/user-attachments/assets/6be990ed-3715-4afe-990d-3aa76ea9c787" />
 
 Welcome to the RIA Optimization page! This section dives into the Recursive Info-Algebra (RIA), the dynamic extension of the RIA_EISA framework that adds "looping" optimization to the model. RIA uses special quantum-inspired circuits to refine simulations over time, making the system smarter and more ordered. We'll break it down simply—imagine RIA as a smart recipe that keeps improving itself by tasting and adjusting the dish until it's perfect.
 
