@@ -56,11 +56,12 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 2. Set up environment: See README.md for dependencies.
 3. Run a simulation: `python c1b.py` (outputs entropy/fidelity plots).
 
-### Detailed Guides
+## Detailed Guides
 - [EISA Algebra Basics](eisa_algebra.md): Explains superalgebra structure and generators.
 - [RIA Optimization](ria_optimization.md): VQC setup and loss minimization.
 - [Simulation Tutorials](simulations/): Step-by-step for each script (c1b.py etc.).
 - [Validation Code (c5cs.py)](validation.md): SymPy for Super-Jacobi and Bayesian analysis.
+- [Equation Self-Consistency in the Manuscript](equation_self_consistency.md): Overview of how equations in the manuscript are internally consistent.
 
 ### API Reference
 - Core functions: `project_to_psd()`, `von_neumann_entropy()`, `fidelity()` from c1b.py.
