@@ -1,4 +1,5 @@
 # Validation Code (c5cs.py): SymPy for Super-Jacobi and Bayesian Analysis
+<img width="327" height="313" alt="image" src="https://github.com/user-attachments/assets/acd096e4-b875-4a9a-910e-12c059353351" />
 
 Welcome to the Validation Code page! This section covers c5cs.py, a special script in the RIA_EISA repository that "double-checks" the math behind the project. It's not a simulation like the others (e.g., c1b.py), but a tool to confirm the model's foundations are solid. We'll explain it simply—think of it as a "quality control" test for the algebra and statistics in the paper, ensuring everything adds up correctly without errors.
 
