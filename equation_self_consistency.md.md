@@ -1,4 +1,5 @@
 # Equation Self-Consistency in the Manuscript
+<img width="330" height="310" alt="image" src="https://github.com/user-attachments/assets/19d101d2-daed-4438-8f72-b5f8a35b5838" />
 
 Welcome to the "Equation Self-Consistency in the Manuscript" wiki page! This page provides an overview of how the equations in the manuscript (30.tex) are internally consistent and aligned with established physical and mathematical principles. We emphasize that all formulas are derived logically, cross-verified where applicable, and support the overall framework without contradictions. To avoid spoiling the manuscript's content, we reference equations by section and paragraph only, without reproducing them. For full details, refer to the manuscript itself.
 
