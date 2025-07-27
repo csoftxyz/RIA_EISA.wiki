@@ -14,7 +14,7 @@ RIA_EISA is an open-source repository implementing four PyTorch simulations to v
   - c4a.py: Cosmic evolution resolving Hubble tension.
 - **Applications**: Predicts observables like fractal masses (~1.618), CMB deviations, and multi-messenger signals for PTA/LISA.
 
-For quick start, see the [README.md](../README.md) in the main repository.
+For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/main/README.md) in the main repository.
 
 ## Roadmap
 
