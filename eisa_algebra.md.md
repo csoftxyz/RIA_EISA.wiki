@@ -1,4 +1,5 @@
 # EISA Algebra Basics
+<img width="355" height="407" alt="image" src="https://github.com/user-attachments/assets/b7686b03-0b86-4b77-8318-502ec1e3bfd2" />
 
 Welcome to the EISA Algebra Basics page! This section offers a beginner-friendly overview of the Extended Integrated Symmetry Algebra (EISA), the foundational mathematical tool in the RIA_EISA project. EISA is a specialized algebraic structure designed to capture symmetries in physics, aiming to bridge quantum mechanics (rules for tiny particles) and general relativity (rules for large-scale gravity). We'll explain it step by step in simple terms—think of it as a set of building blocks that describe how the universe's "rules" fit together.
 
