@@ -12,6 +12,8 @@ c5cs.py is the "proof checker" for two key parts of the paper:
 - **Bayesian Analysis**: A stats method to compare models (RIA vs. standard cosmology) for explaining universe expansion puzzles (Hubble tension).
 
 Why important? The paper claims the model is "near-perfect," but needs evidence. This script provides it: tiny errors in algebra (almost zero) and a score (~2.31) favoring the new model. It generates two figures (51: heatmap of tiny mistakes; 52: scatterplot of probabilities) mentioned in the appendices.
+https://github.com/csoftxyz/RIA_EISA/blob/main/51.png
+https://github.com/csoftxyz/RIA_EISA/blob/main/52.png
 
 ## SymPy Part: Checking Super-Jacobi Rules
 
