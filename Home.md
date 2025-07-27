@@ -1,5 +1,6 @@
 # Welcome to the RIA_EISA Wiki!
-![RIA_EISA](https://github.com/csoftxyz/RIA_EISA/blob/main/EISA.jpg =400x300)
+<img width="720" height="960" alt="image" src="https://github.com/user-attachments/assets/ecd67083-8348-401f-be16-7fd81fde8253" />
+
 
 This wiki serves as a central hub for the RIA_EISA project, documenting the Extended Integrated Symmetry Algebra (EISA) with Recursive Info-Algebra (RIA) framework. Here, you'll find detailed explanations, development roadmaps, current status updates, and resources to contribute or reproduce our simulations. The project explores quantum field dynamics through an effective field theory (EFT) model, validated via PyTorch simulations, as detailed in the manuscript "Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics" (LaTeX source: 30.tex).
 
