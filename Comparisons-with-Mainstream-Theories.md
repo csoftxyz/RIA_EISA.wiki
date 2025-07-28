@@ -1,4 +1,6 @@
 
+<img width="407" height="501" alt="image" src="https://github.com/user-attachments/assets/f7d444fa-2009-4815-96a8-62e993443a8b" />
+
 
 Welcome to the Comparisons with Mainstream Theories page! This section pays tribute to the groundbreaking work in physics that inspires our EISA-RIA framework, while highlighting how it offers a fresh perspective. Mainstream theories like string theory, loop quantum gravity (LQG), and grand unified theories (GUTs) are pillars of modern physics—they've shaped our understanding of the universe like master architects building the foundations of a grand cathedral. We deeply respect their mathematical elegance and empirical insights, and EISA-RIA builds upon their legacy by exploring an alternative path as an exploratory effective field theory (EFT). Think of it as a new branch on a mighty tree: honoring the roots while growing in a different direction.
 
