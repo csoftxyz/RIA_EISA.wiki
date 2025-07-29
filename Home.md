@@ -67,7 +67,7 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [Validation Code (c5cs.py)](validation.md): SymPy for Super-Jacobi and Bayesian analysis.
 - [Equation Self-Consistency in the Manuscript](equation_self_consistency.md): Overview of how equations in the manuscript are internally consistent.
 - [Comparisons with Mainstream Theories](https://github.com/csoftxyz/RIA_EISA/wiki/Comparisons-with-Mainstream-Theories): Highlights differences from established models while honoring their foundational contributions.
-- [Acknowledgment of Prior Work](https://github.com/csoftxyz/RIA_EISA/wiki/Acknowledgment-of-Prior-Work): Honors foundational research inspiring the framework, including the SPIE publication.
+
 
 
 ### API Reference
