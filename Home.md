@@ -31,7 +31,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 ### Phase 2: Extensions and Optimizations (In Progress)
 - Extend to 16x16 matrices for higher irreps.
 - Incorporate full-loop corrections to reduce uncertainties below 10%.
-- Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98).
+- Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98), noting high computational costs for VQC rentals which may require additional funding.
 - Benchmark against string theory/LQG simulations (target 20% faster convergence).
 
 ### Phase 3: Validation and Applications (Future)
@@ -40,7 +40,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 - Explore IIT emergent metrics and collider anomalies (FCC integration).
 - Release v1.0 with open-source datasets and tutorials.
 
-Timeline: Phase 2 completion by Q1 2026; Phase 3 starts Q2 2026.
+Timeline: Phase 2 target completion by Q2 2026, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful PRD publication outcomes and funding availability. We encourage community contributions to accelerate progress!
 
 ## Current Status
 
