@@ -70,6 +70,9 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [Equation Self-Consistency in the Manuscript](equation_self_consistency.md): Overview of how equations in the manuscript are internally consistent.
 - [Comparisons with Mainstream Theories](https://github.com/csoftxyz/RIA_EISA/wiki/Comparisons-with-Mainstream-Theories): Highlights differences from established models while honoring their foundational contributions.
 
+## Science Education for Teenagers
+- Chapter 1: The "Lego Primary Colors" Manual for Physics
+
 
 
 ### API Reference
