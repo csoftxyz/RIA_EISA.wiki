@@ -74,6 +74,7 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [Chapter 1](Chapter1.md):The "Lego Primary Colors" Manual for Physics
 - [Chapter 2](Chapter2.md):Setting Rules for Cosmic Lego—Physics’ "Lego Constitution"
 - [Chapter 3](Chapter3.md):Weighing Cosmic Lego—Predicting Dark Matter with the "Lego Scale"
+- [Chapter 4](Chapter4.md):The Lego Engine of an Expanding Universe—Stepping on the Gas for Cosmic Acceleration
 
 ### API Reference
 - Core functions: `project_to_psd()`, `von_neumann_entropy()`, `fidelity()` from c1b.py.
