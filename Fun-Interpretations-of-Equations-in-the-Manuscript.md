@@ -1,6 +1,4 @@
-以下是将第8页后内容整理的青少年友好版英语解释，包含视觉化符号和颜色标记（适合Wiki格式）：
 
----
 
 ### 🌌 **Quantum Rules Simplified**  
 *(Like "game rules" for particles)*  
