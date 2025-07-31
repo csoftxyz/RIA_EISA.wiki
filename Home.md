@@ -72,7 +72,7 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 
 ## Science Education for Teenagers
 - [Chapter 1](Chapter1.md):The "Lego Primary Colors" Manual for Physics
-
+- [Chapter 2](Chapter2.md):Setting Rules for Cosmic Lego—Physics’ "Lego Constitution"
 
 
 ### API Reference
