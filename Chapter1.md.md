@@ -1,4 +1,5 @@
 ### Title: Chapter 1: The "Lego Primary Colors" Manual for Physics
+<img width="371" height="363" alt="image" src="https://github.com/user-attachments/assets/1651c82e-2d60-44eb-80f7-91585c26318d" />
 
 **Core Mission:** Solve the century-old puzzle of how to fit "quantum Lego bricks" and "gravity Lego bricks" together.
 
