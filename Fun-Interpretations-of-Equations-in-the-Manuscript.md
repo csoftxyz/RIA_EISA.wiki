@@ -179,14 +179,11 @@ B --> E[Wiki Format]
 | `High-res CMB (ℓ)`     | >2000       | James Webb Telescope |  
 | `gw_power/sens`        | >10⁻⁵⁰      | LISA gravitational wave detector |  
 
-```mermaid
 pie
     title Why These Formulas Matter
     “Solve Hubble tension” ： 35
     “Unite quantum/gravity” ： 40
     “Predict new particles” ： 25
-```
-
 ---
 
 ### 🚀 **Quick Recap Cheat Sheet**  
