@@ -7,6 +7,8 @@ This wiki serves as a central hub for the RIA_EISA project, documenting the Exte
 * csoft@hotmail.com & csoft@live.cn
 * https://github.com/csoftxyz/RIA_EISA
 
+Given that the paper is available as a preprint on preprints.org, please visit the URL: https://www.preprints.org/manuscript/202507.2681/v1 for access. We warmly welcome reviews and feedback from global peers. DOI: 10.20944/preprints202507.2681.v1 (registering DOI).
+
 ## Project Overview
 
 RIA_EISA is an open-source repository implementing four PyTorch simulations to validate the EISA-RIA model for unifying quantum mechanics and general relativity aspects. Key features:
