@@ -71,10 +71,11 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [Comparisons with Mainstream Theories](https://github.com/csoftxyz/RIA_EISA/wiki/Comparisons-with-Mainstream-Theories): Highlights differences from established models while honoring their foundational contributions.
 
 ## Science Education for Teenagers
-- [Chapter 1](Chapter1.md):The "Lego Primary Colors" Manual for Physics
-- [Chapter 2](Chapter2.md):Setting Rules for Cosmic Lego—Physics’ "Lego Constitution"
-- [Chapter 3](Chapter3.md):Weighing Cosmic Lego—Predicting Dark Matter with the "Lego Scale"
-- [Chapter 4](Chapter4.md):The Lego Engine of an Expanding Universe—Stepping on the Gas for Cosmic Acceleration
+- [Chapter 1 ](Chapter1.md):The "Lego Primary Colors" Manual for Physics
+- [Chapter 2 ](Chapter2.md):Setting Rules for Cosmic Lego—Physics’ "Lego Constitution"
+- [Chapter 3 ](Chapter3.md):Weighing Cosmic Lego—Predicting Dark Matter with the "Lego Scale"
+- [Chapter 4 ](Chapter4.md):The Lego Engine of an Expanding Universe—Stepping on the Gas for Cosmic Acceleration
+- [Chapter 5 ](Chapter5.md):Final Appendix: Issuing "Anti-Counterfeit Certificates" for Cosmic Lego
 
 ### API Reference
 - Core functions: `project_to_psd()`, `von_neumann_entropy()`, `fidelity()` from c1b.py.
