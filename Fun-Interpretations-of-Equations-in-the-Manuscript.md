@@ -1,8 +1,4 @@
 
-
-### 🌌 **Quantum Rules Simplified**  
-*(Like "game rules" for particles)*  
-
 #### 1. **Boson Swap Game**  
 `[B_k, B_l] = i f_{klm} B_m`  
 🔵 **Meaning**: When two force-carriers (bosons) swap places, they create a new boson!  
