@@ -42,7 +42,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 - Explore IIT emergent metrics and collider anomalies (FCC integration).
 - Release v1.0 with open-source datasets and tutorials.
 
-Timeline: Phase 2 target completion by Q2 2026, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful PRD publication outcomes and funding availability. We encourage community contributions to accelerate progress!
+Timeline: Phase 2 target completion by Q2 2026, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful XXX publication outcomes and funding availability. We encourage community contributions to accelerate progress!
 *Funding Update (July 29, 2025): Seeking Jilin University grants; VQC costs estimated at $30k/year. Progress updates via [Issues](https://github.com/csoftxyz/RIA_EISA/issues).*
 
 ## Current Status
