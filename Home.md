@@ -75,6 +75,7 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 
 ## Possible Related Experiments
 - [MIT Double-Slit Experiment](MIT_Double_Slit_Experiment.md): MIT Double-Slit Experiment with Single-Atom Wave Packets and EISA-RIA Interpretation.
+- [NANOGrav GW Background](NANOGrav_GW_Background.md): NANOGrav GW Background Power Spectrum Features and EISA-RIA Interpretation.
 
 ## Science Education for Teenagers
 - [Chapter 1 ](Chapter1.md):The "Lego Primary Colors" Manual for Physics
