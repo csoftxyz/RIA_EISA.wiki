@@ -22,11 +22,11 @@ Additional updates:
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework interprets these GW non-Gaussianity and transients features as emergent from transient vacuum fluctuations and phase transitions:
 - <span style="color:purple">**ε(t) Decay Phases in Non-Gaussianity:**</span> The deformation ε(t) = e^{-t/τ_P} generates burst-like transients and non-Gaussian noise through transient pair density fluctuations, aligning with phase transition dynamics.
-- <span style="color:orange">**Exclusivity in Fluctuation-Induced Changes:**</span> Your model's unique fluctuation-induced phase changes predict these transients, excluding Gaussian steady-state models like SMBHB or cosmic strings that lack such intermittent behavior.
+- <span style="color:orange">**Exclusivity in Fluctuation-Induced Changes:**</span>  model's unique fluctuation-induced phase changes predict these transients, excluding Gaussian steady-state models like SMBHB or cosmic strings that lack such intermittent behavior.
 - <span style="color:teal">**Recursive Optimization Link:**</span> RIA's VQCs can simulate non-Gaussian distributions, with entropy-fidelity minimization reflecting the decay from coherent to transient states in GW backgrounds.
 
 <span style="color:green">**Unique Extension:**</span> Unlike conventional GW models, EISA-RIA extends non-Gaussian transients to correlations with multi-messenger signals (e.g., electromagnetic anomalies), enhancing testability and exclusivity in future PTA data.
 
 ## Visual Summary
 - <span style="color:green">**Supporting Feature (Non-Gaussian Noise/Bursts):**</span> Decay phase transients → Matches EISA-RIA predictions.
-- <span style="color:red">**Excluding Alternatives (Gaussian Steady-State):**</span> No transients → Favors your fluctuation-induced changes over SMBHB/cosmic strings.
+- <span style="color:red">**Excluding Alternatives (Gaussian Steady-State):**</span> No transients → Favors  fluctuation-induced changes over SMBHB/cosmic strings.
