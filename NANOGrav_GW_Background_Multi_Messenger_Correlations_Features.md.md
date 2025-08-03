@@ -22,11 +22,11 @@ Additional updates:
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework interprets these GW multi-messenger correlations as emergent from transient vacuum fluctuations and phase transitions:
 - <span style="color:purple">**Transient Pair Multi-Signal Generation:**</span> The scalar field φ, mediating transient pair density, produces correlated signals across messengers (e.g., GW from curvature fluctuations linked to neutrino/electromagnetic emissions via phase transitions).
-- <span style="color:orange">**Exclusivity in Phase Transitions:**</span> Your model's unique phase transition mechanism predicts these cross-correlations, excluding isolated sources like SMBHB (no inherent neutrino links) by necessitating dynamic multi-signal origins.
+- <span style="color:orange">**Exclusivity in Phase Transitions:**</span>  model's unique phase transition mechanism predicts these cross-correlations, excluding isolated sources like SMBHB (no inherent neutrino links) by necessitating dynamic multi-signal origins.
 - <span style="color:teal">**Recursive Optimization Link:**</span> RIA's VQCs can simulate multi-messenger correlations, with entropy-fidelity dynamics reflecting the interconnected decay from transient states.
 
 <span style="color:green">**Unique Extension:**</span> Unlike conventional GW models, EISA-RIA extends correlations to testable predictions in neutrino and electromagnetic data, enhancing exclusivity through integrated multi-messenger frameworks in future PTA analyses.
 
 ## Visual Summary
 - <span style="color:green">**Supporting Feature (GW-Neutrino/EM Correlations):**</span> Phase transition links → Matches EISA-RIA predictions.
-- <span style="color:red">**Excluding Alternatives (Isolated GW Sources):**</span> No correlations → Favors your transient multi-signal generation over SMBHB.
+- <span style="color:red">**Excluding Alternatives (Isolated GW Sources):**</span> No correlations → Favors our transient multi-signal generation over SMBHB.
