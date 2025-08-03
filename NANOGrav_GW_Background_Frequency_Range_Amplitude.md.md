@@ -21,11 +21,11 @@ Additional updates:
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework views these GW frequency and amplitude features as emergent from transient vacuum fluctuations and phase transitions:
 - <span style="color:purple">**φ-Field Induced Fluctuations in Frequency Range:**</span> The scalar field φ, representing transient pair density, generates anomalies in the nHz-mHz range via coupling to curvature (κ R φ term), leading to deviations from standard slopes and matching phase transition predictions.
-- <span style="color:orange">**Exclusivity in Transient Mediation:**</span> Your model's unique low-frequency transient mediation through phase transitions predicts these amplitude deviations, excluding models like cosmic string loops or domain walls that lack such dynamic low-frequency components.
+- <span style="color:orange">**Exclusivity in Transient Mediation:**</span>  model's unique low-frequency transient mediation through phase transitions predicts these amplitude deviations, excluding models like cosmic string loops or domain walls that lack such dynamic low-frequency components.
 - <span style="color:teal">**Recursive Optimization Link:**</span> RIA's VQCs can simulate these frequency anomalies, with entropy-fidelity minimization reflecting the transition from coherent to decoherent states in GW propagation.
 
 <span style="color:green">**Unique Extension:**</span> Unlike conventional GW models, EISA-RIA extends these features to multi-messenger correlations (e.g., with neutrino fluxes), enhancing testability and exclusivity in future PTA data.
 
 ## Visual Summary
 - <span style="color:green">**Supporting Feature (Dominant nHz-mHz with Anomalies):**</span> Phase transition deviations → Matches EISA-RIA predictions.
-- <span style="color:red">**Excluding Alternatives (Standard Slopes like f^{-2/3}):**</span> No anomalies → Favors your transient mediation over SMBHB/cosmic strings.
+- <span style="color:red">**Excluding Alternatives (Standard Slopes like f^{-2/3}):**</span> No anomalies → Favors  transient mediation over SMBHB/cosmic strings.
