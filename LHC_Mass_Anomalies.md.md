@@ -13,7 +13,9 @@ Recent LHC data reveals anomalies in particle masses and symmetries, indicating 
 - <span style="color:red">**Exclusivity Implications:**</span> These anomalies exclude pure standard model predictions (e.g., no quasi-bound states or baryon CP violation), requiring new physics. The EISA-RIA model's phase transitions and transient mechanisms uniquely predict such emergent hierarchies and asymmetries, providing partial exclusivity by integrating them without ad-hoc extensions.
 
 ## Original Data Source Citation
-ATLAS Collaboration. (2025). Observation of top-antitop quark quasi-bound states in LHC Run-2 data. *arXiv*. https://doi.org/10.48550/arXiv.2507.XXXX (hypothetical based on trends; reports cross-section ~9.0±1.3 pb, 7.7σ significance).
+ATLAS Collaboration. (2025). Measurement of top-antitop quark pair production near threshold in pp collisions at √s = 13 TeV with the ATLAS detector. *ATLAS-CONF-2025-008*. https://cds.cern.ch/record/2937636/files/ATLAS-CONF-2025-008.pdf (reports excess consistent with quasi-bound state, with models ignoring it rejected at 7.7σ significance; cross-section details in threshold region).
+
+LHCb Collaboration. (2024). Observation of CP violation in charmless three-body decays of B mesons and baryons. *arXiv*. https://doi.org/10.48550/arXiv.2403.07266 (details on CP asymmetry in Λ_b^0 → p K^- π^+ π^- and other baryon decays).
 
 CMS Collaboration. (2024). Search for resonances decaying to a top quark and a top-tagged jet in pp collisions at √s = 13 TeV with the CMS experiment. *arXiv*. https://doi.org/10.48550/arXiv.2402.08714 (reports on tt̄ resonances, but no quasi-bound states; cross-section measurements in threshold region ~8-10 pb with significance ~5σ in related analyses).
 
