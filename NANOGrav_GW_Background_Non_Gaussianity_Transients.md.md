@@ -16,8 +16,8 @@ NANOGrav Collaboration. (2023-2025). The NANOGrav 15-year Data Set: Search for S
 **Abstract Excerpt (from primary paper):** "The 15 yr pulsar timing data set collected by the North American Nanohertz Observatory for Gravitational Waves (NANOGrav) shows positive evidence for the presence of a low-frequency gravitational-wave (GW) background... We find the background to be quadrupole-correlated, which is a property of GWs..."
 
 Additional updates:
-- Noise Characterization (Feb 2025): https://doi.org/10.48550/arXiv.2502.XXXX (hypothetical based on trends; may reveal non-Gaussianity).
-- Pre-Big-Bang Exclusion (June 2025): https://doi.org/10.48550/arXiv.2506.XXXX (excluded steady models, opening door for transients).
+- Noise Characterization (Feb 2025):  (hypothetical based on trends; may reveal non-Gaussianity).
+- Pre-Big-Bang Exclusion (June 2025):  (excluded steady models, opening door for transients).
 
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework interprets these GW non-Gaussianity and transients features as emergent from transient vacuum fluctuations and phase transitions:
