@@ -21,11 +21,11 @@ Additional updates:
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework interprets these GW polarization features as emergent from transient vacuum fluctuations and phase transitions:
 - <span style="color:purple">**φ-Field Coupling in Polarization Modes:**</span> The scalar field φ, mediating transient pair density, introduces scalar polarization components (>10%) alongside tensor modes in low-frequency signals, arising from curvature coupling (κ R φ term).
-- <span style="color:orange">**Exclusivity in Transient Intermediary:**</span> Your model's unique graviton-like transient intermediary through phase transitions predicts mixed modes, excluding pure tensor models like SMBHB (no scalar) or those with dominant vector modes.
+- <span style="color:orange">**Exclusivity in Transient Intermediary:**</span>  model's unique graviton-like transient intermediary through phase transitions predicts mixed modes, excluding pure tensor models like SMBHB (no scalar) or those with dominant vector modes.
 - <span style="color:teal">**Recursive Optimization Link:**</span> RIA's VQCs can simulate polarization mixing, with entropy-fidelity dynamics reflecting the transition from tensor-dominant to scalar-influenced states in GW propagation.
 
 <span style="color:green">**Unique Extension:**</span> Unlike conventional GW models, EISA-RIA extends mixed polarization to correlations with multi-messenger signals (e.g., neutrino anomalies), enhancing testability and exclusivity in future PTA analyses.
 
 ## Visual Summary
 - <span style="color:green">**Supporting Feature (Mixed Tensor-Scalar >10%):**</span> Phase transition coupling → Matches EISA-RIA predictions.
-- <span style="color:red">**Excluding Alternatives (Pure Tensor):**</span> No scalar modes → Favors your transient intermediary over SMBHB/GR-only models.
+- <span style="color:red">**Excluding Alternatives (Pure Tensor):**</span> No scalar modes → Favors  transient intermediary over SMBHB/GR-only models.
