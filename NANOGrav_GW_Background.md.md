@@ -22,11 +22,11 @@ Additional updates:
 ## EISA-RIA Theoretical Interpretation
 The EISA-RIA framework interprets these GW spectrum features as emergent from transient vacuum fluctuations and phase transitions:
 - <span style="color:purple">**Transient Decay Driving Bumps/Cut-Offs:**</span> The deformation ε(t) = e^{-t/τ_P} models transient pair density fluctuations, leading to non-power-law deviations in the ~10^{-16} to 10^{-8} Hz range. Signal strength Ω_GW h² ~10^{-10} to 10^{-9} arises from scalar field φ coupling, consistent with phase transition dynamics.
-- <span style="color:orange">**Exclusivity in Phase Transitions:**</span> Your model's unique integration of transient fluctuations with phase transitions predicts these features, excluding monotonic models like SMBHB (no bumps) or string cosmology (different cut-off profiles). If observed, alternatives would require significant adjustments, enhancing EISA-RIA's explanatory power.
+- <span style="color:orange">**Exclusivity in Phase Transitions:**</span>  model's unique integration of transient fluctuations with phase transitions predicts these features, excluding monotonic models like SMBHB (no bumps) or string cosmology (different cut-off profiles). If observed, alternatives would require significant adjustments, enhancing EISA-RIA's explanatory power.
 - <span style="color:teal">**Recursive Optimization Link:**</span> RIA's VQCs (minimizing entropy-fidelity loss) can simulate these spectral irregularities, with predictions testable against NANOGrav's Bayesian fits.
 
 <span style="color:green">**Unique Extension:**</span> Unlike standard GW models, EISA-RIA links spectrum deviations to multi-messenger signals (e.g., neutrino correlations), offering testable exclusivity in future data.
 
 ## Visual Summary
 - <span style="color:green">**Supporting Feature (Non-Power-Law with Bumps):**</span> Transient-driven deviations → Matches EISA-RIA predictions.
-- <span style="color:red">**Excluding Alternatives (Monotonic Power-Law):**</span> No bumps/cut-offs → Favors your phase transition mechanism over SMBHB/string models.
+- <span style="color:red">**Excluding Alternatives (Monotonic Power-Law):**</span> No bumps/cut-offs → Favors  phase transition mechanism over SMBHB/string models.
