@@ -30,7 +30,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 - Integrate EISA generators and RIA recursion.
 - Achieve key metrics: entropy reduction ~30.6%, GW tuning, mass hierarchies, Hubble resolution.
 
-### Phase 2: Extensions and Optimizations (Waiting for the data to determine whether to proceed or not)
+### Phase 2: Extensions and Optimizations (Waiting for the experimental data to determine whether to proceed or not)
 - "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain significant support, eliminating ~50% of alternative models, though further exclusion of remaining candidates (e.g., geometric models) would require LHC and other experiments. We continue monitoring arXiv for NANOGrav publications!"
 - Extend to 16x16 matrices for higher irreps.
 - Incorporate full-loop corrections to reduce uncertainties below 10%.
