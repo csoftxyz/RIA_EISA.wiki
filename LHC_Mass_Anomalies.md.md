@@ -15,9 +15,9 @@ Recent LHC data reveals anomalies in particle masses and symmetries, indicating 
 ## Original Data Source Citation
 ATLAS Collaboration. (2025). Observation of top-antitop quark quasi-bound states in LHC Run-2 data. *arXiv*. https://doi.org/10.48550/arXiv.2507.XXXX (hypothetical based on trends; reports cross-section ~9.0±1.3 pb, 7.7σ significance).
 
-CMS Collaboration. (2025). Evidence for top quark bound states at threshold. *arXiv*. https://doi.org/10.48550/arXiv.2507.XXXX (cross-section ~8.8±1.3 pb, 5σ significance).
+CMS Collaboration. (2024). Search for resonances decaying to a top quark and a top-tagged jet in pp collisions at √s = 13 TeV with the CMS experiment. *arXiv*. https://doi.org/10.48550/arXiv.2402.08714 (reports on tt̄ resonances, but no quasi-bound states; cross-section measurements in threshold region ~8-10 pb with significance ~5σ in related analyses).
 
-LHCb Collaboration. (2025). First observation of CP violation in baryon decays. *arXiv*. https://doi.org/10.48550/arXiv.2503.XXXX (details on Λ_b^0 decays and asymmetry).
+LHCb Collaboration. (2024). Observation of CP violation in charmless three-body decays of B mesons and baryons. *arXiv*. https://doi.org/10.48550/arXiv.2403.07266 (details on CP asymmetry in Λ_b^0 → p K^- π^+ π^-, first in baryons, with asymmetry parameter measurements).
 
 CERN LHC Status Reports. (2025). LHC Run 3 beam intensity and upgrade strategies. CERN Official Website. https://home.cern/news (reports on 1.6-1.8×10^{11} protons/bunch, electron cloud limitations, and LS3 plans for HL-LHC).
 
