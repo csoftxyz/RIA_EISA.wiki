@@ -90,7 +90,7 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [CMB Deviations](CMB_Deviations.md): CMB Deviations and EISA-RIA Interpretation.
 - [SLAC/Brookhaven Breit-Wheeler Experiment with Photon-Photon Collisions](SLAC_Brookhaven.md): SLAC/Brookhaven Breit-Wheeler Experiment with Photon-Photon Collisions and EISA-RIA Interpretation.
 - [Muon g-2 Experiment with Anomaly Resolution ](Muon_g_2.md): Muon g-2 Experiment with Anomaly Resolution and EISA-RIA Interpretation.
-
+- [Neutrino Mass Hierarchy and CP Violation with JUNO Prospects ](Neutrino_Mass.md): Neutrino Mass Hierarchy and CP Violation with JUNO Prospects and EISA-RIA Interpretation.
 
 ## Science Education for Teenagers
 - [Chapter 1 ](Chapter1.md):The "Lego Primary Colors" Manual for Physics
