@@ -113,7 +113,7 @@ Code of Conduct: Adhere to open-source ethics; no conflicts of interest.
 
 ## Contact
 
-For queries: csoft@hotmail.com (Weitong Hu).  
+For queries: csoft@hotmail.com .  
 Join discussions on [Issues](https://github.com/csoftxyz/RIA_EISA/issues) or email authors.
 
 This wiki is collaboratively editable—help improve it!
