@@ -87,10 +87,5 @@
 | Antiproton \( \Delta g/g \) | \( 8.5 \times 10^{-10} \) | \( \pm 0.3 \times 10^{-10} \) | Null at \( 5\sigma \) |  
 | Moiré Gap \( \Delta_3 \) | \( 18.6 \, \text{meV} \) at \( 6.42 \, \text{GPa} \) | \( \pm 0.5 \, \text{meV} \) | \( |P_c - 6.42| > 0.2 \, \text{GPa} \) |  
 
-> **Title Rationale**:  
-> - **"Crucible"** implies severe but transformative testing  
-> - **"Decisive Falsification"** appeals to Popperian scientific ethos  
-> - **"Near-Term"** emphasizes achievability within 3 years  
-> - **"EISA-RIA"** branding establishes theory identity  
 
 
