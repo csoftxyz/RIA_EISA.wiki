@@ -79,6 +79,9 @@ Track progress via [Issues](https://github.com/csoftxyz/RIA_EISA/issues) and [Mi
 - [Muon g-2 Experiment with Anomaly Resolution ](Muon_g_2.md): Muon g-2 Experiment with Anomaly Resolution and EISA-RIA Interpretation.
 - [Neutrino Mass Hierarchy and CP Violation with JUNO Prospects ](Neutrino_Mass.md): Neutrino Mass Hierarchy and CP Violation with JUNO Prospects and EISA-RIA Interpretation.
 - [Lepton Flavor Universality Violation (LHCb Legacy Issue) ](LHCb_Legacy_Issue.md): Lepton Flavor Universality Violation (LHCb Legacy Issue) and EISA-RIA Interpretation.
+- [EISA-RIA Predictions for New Particles at High Energies](New_Particles_at_High_Energies.md): EISA-RIA Predictions for New Particles at High Energies.
+
+
 ## Science Education for Teenagers
 - [Chapter 1 ](Chapter1.md): The "Lego Primary Colors" Manual for Physics
 - [Chapter 2 ](Chapter2.md): Setting Rules for Cosmic Lego—Physics’ "Lego Constitution"
