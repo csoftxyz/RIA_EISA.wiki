@@ -1,16 +1,21 @@
 # Welcome to the RIA_EISA Wiki!
-<img width="355" height="412" alt="image" src="https://github.com/user-attachments/assets/866c3ebc-a45c-48af-aa74-eb48efbfb236" />
-This wiki serves as a central hub for the RIA_EISA project, documenting the Extended Integrated Symmetry Algebra (EISA) with Recursive Info-Algebra (RIA) framework. Here, you'll find detailed explanations, development roadmaps, current status updates, and resources to contribute or reproduce our simulations. The project explores quantum field dynamics through an effective field theory (EFT) model, validated via PyTorch simulations, as detailed in the manuscript "Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics" (LaTeX source: 69a.tex).
-* csoft@hotmail.com & csoft@live.cn
-* https://github.com/csoftxyz/RIA_EISA
-* [About My Research Attitude](Attitude.md):
-I have great respect for scholars in string theory, quantum gravity, and related fields. The theoretical systems built through decades of work represent invaluable achievements of human intellect.
-In proposing the EISA-RIA theory, I don't seek to challenge anyone or overthrow existing frameworks. As an independent researcher, I'm fully aware this work may never gain mainstream acceptance.
-But understanding reality's essence is my personal quest. Even if future experimental evidence fully supports this theory, I won't engage in academic debates—because I sincerely respect the dedication every scholar has poured into their models.
-My goal is simple: to verify my understanding of the cosmos in my own way. This has nothing to do with awards, positions, or recognition. It's just one individual's humble tribute to truth.
-Given that the paper is available as a preprint on preprints.org, please visit the URL: (https://www.preprints.org/manuscript/202507.2681/v2) for access. We warmly welcome reviews and feedback from global peers. DOI: 10.20944/preprints202507.2681.v1 (registering DOI). Our initial idea, that quantum fluctuation lifting/dropping dynamics couple with curvature to generate gravitational effects, originated from our previous research. A related paper has now been published in the Proceedings of SPIE: ( https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1117/12.3070369.short )
-[download1](https://www.preprints.org/manuscript/202507.2681/v2).
-[download2](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1117/12.3070369.short).
+
+![Image](https://github.com/user-attachments/assets/866c3ebc-a45c-48af-aa74-eb48efbfb236)
+
+This wiki serves as the central hub for the RIA_EISA project, documenting the **Extended Integrated Symmetry Algebra (EISA)** with **Recursive Info-Algebra (RIA)** framework. Here, you will find detailed explanations, development roadmaps, current status updates, and resources to contribute to or reproduce our simulations. The project explores quantum field dynamics through an effective field theory (EFT) model, validated via PyTorch simulations, as detailed in the manuscript *"Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics"* (LaTeX source: 69d3.tex).
+
+- **Contact**: [csoft@hotmail.com](mailto:csoft@hotmail.com), [csoft@live.cn](mailto:csoft@live.cn)
+- **Repository**: [https://github.com/csoftxyz/RIA_EISA](https://github.com/csoftxyz/RIA_EISA)
+- **Preprint**: Available on Preprints.org at [https://www.preprints.org/manuscript/202507.2681/v2](https://www.preprints.org/manuscript/202507.2681/v2), DOI: [10.20944/preprints202507.2681.v1](https://doi.org/10.20944/preprints202507.2681.v1)
+- **Related Publication**: A related paper on transient quantum dynamics is published in *Proceedings of SPIE*: [Towards a Unified Framework of Transient Quantum Dynamics – Integrating Quantum Vacuum Fluctuations with Gravitational Norms](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1117/12.3070369.short)
+
+## About My Research Attitude
+I hold great respect for scholars in string theory, quantum gravity, and related fields. Their decades-long contributions represent invaluable achievements of human intellect. The EISA-RIA theory is not intended to challenge or replace existing frameworks. As an independent researcher, I understand that this work may not gain mainstream acceptance.
+
+My goal is to explore the essence of reality through a personal lens. Even if future experiments fully support EISA-RIA, I have no interest in academic debates, as I deeply respect the dedication of all scholars to their models. This project is a humble pursuit of truth, independent of awards, positions, or recognition. It is simply one individual’s contribution to understanding the cosmos.
+
+We warmly welcome reviews and feedback from global peers via the Preprints.org platform. Our core idea—that quantum fluctuation lifting/dropping dynamics couple with curvature to generate gravitational effects—originates from prior research and is further explored in the SPIE publication.
+
 
 ## Project Overview
 RIA_EISA is an open-source repository implementing four PyTorch simulations to validate the EISA-RIA model for unifying quantum mechanics and general relativity aspects. Key features:
