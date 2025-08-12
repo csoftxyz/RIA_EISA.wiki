@@ -10,6 +10,8 @@ But understanding reality's essence is my personal quest. Even if future experim
 My goal is simple: to verify my understanding of the cosmos in my own way. This has nothing to do with awards, positions, or recognition. It's just one individual's humble tribute to truth.
 Given that the paper is available as a preprint on preprints.org, please visit the URL: (https://www.preprints.org/manuscript/202507.2681/v2) for access.
  We warmly welcome reviews and feedback from global peers. DOI: 10.20944/preprints202507.2681.v1 (registering DOI). Our initial idea, that quantum fluctuation lifting/dropping dynamics couple with curvature to generate gravitational effects, originated from our previous research. A related paper has now been published in the Proceedings of SPIE: (https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1117/12.3070369.short)
+* https://www.preprints.org/manuscript/202507.2681/v2
+* https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1117/12.3070369.short
 
 ## Project Overview
 RIA_EISA is an open-source repository implementing four PyTorch simulations to validate the EISA-RIA model for unifying quantum mechanics and general relativity aspects. Key features:
