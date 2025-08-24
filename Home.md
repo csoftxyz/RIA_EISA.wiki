@@ -46,7 +46,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 * Explore IIT emergent metrics and collider anomalies (FCC integration).
 * Release v1.0 with open-source datasets and tutorials. 
 
-Timeline: Phase 2 target completion by ????, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful publication outcomes and funding availability. We encourage community contributions to accelerate progress!
+Timeline: Phase 2 target completion by ????, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in ???? or later, contingent on successful publication outcomes and funding availability. We encourage community contributions to accelerate progress!
 
 Based on peer feedback, temporarily terminate this project, waiting for reasonable experimental data to continue, thank the reviewers for their efforts.(https://github.com/csoftxyz/RIA_EISA/issues).*
 ## Current Status
