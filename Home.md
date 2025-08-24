@@ -23,24 +23,32 @@ RIA_EISA is an open-source repository implementing seven PyTorch simulations to 
   - c7.py: CMB power spectrum analysis (fits Planck TT, κ≈0.31, n≈7, A_v≈2.1×10^{-9}, χ²/dof~1.1).
 - **Applications**: Predicts observables like fractal masses (~1.618), CMB deviations (~10^{-7}), and multi-messenger signals for PTA/LISA.
 For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/main/README.md) in the main repository.
-## Roadmap
-### Phase 1: Core Implementation (Completed)
-- Develop and validate seven PyTorch simulations (c1.py to c7.py).
-- Integrate EISA generators and RIA recursion.
-- Achieve key metrics: entropy reduction ~40.2%, GW tuning, mass hierarchies, Hubble resolution, algebraic closure, universe modeling, and CMB inverse fitting.
-### Phase 2: Extensions and Optimizations (In Progress, Pending Experimental Data)
-- "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain significant support, eliminating ~50% of alternative models, though further exclusion of remaining candidates (e.g., geometric models) would require LHC and other experiments. We continue monitoring arXiv for NANOGrav publications!"
-- Extend to 128x128 matrices for higher irreps (implemented in c3.py, c5.py variants).
-- Incorporate full-loop corrections to reduce uncertainties below 10%.
-- Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98), noting high computational costs for VQC rentals which may require additional funding.
-- Benchmark against string theory/LQG simulations (target 20% faster convergence).
-### Phase 3: Validation and Applications (Future)
-- Compare predictions with LISA/PTA data for GW validation.
-- Collaborate on lattice \(\mathcal{A}_{EISA}\) with Monte Carlo renormalization.
-- Explore IIT emergent metrics and collider anomalies (FCC integration).
-- Release v1.0 with open-source datasets and tutorials.
-Timeline: Phase 2 target completion by Q2 2026, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful publication outcomes and funding availability. We encourage community contributions to accelerate progress!
-*Funding Update (August 18, 2025): Seeking Jilin University grants; VQC costs estimated at $30k/year. Progress updates via [Issues](https://github.com/csoftxyz/RIA_EISA/issues).*
+# Roadmap
+
+## Phase 1: Core Implementation (Completed)
+
+* Develop and validate seven PyTorch simulations (c1.py to c7.py).
+* Integrate EISA generators and RIA recursion.
+* Achieve key metrics: entropy reduction ~40.2%, GW tuning, mass hierarchies, Hubble resolution, algebraic closure, universe modeling, and CMB inverse fitting.
+
+## Phase 2: Extensions and Optimizations (In Progress, Pending Experimental Data)
+
+* "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain significant support, eliminating ~50% of alternative models, though further exclusion of remaining candidates (e.g., geometric models) would require LHC and other experiments. We continue monitoring arXiv for NANOGrav publications!"
+* Extend to 128x128 matrices for higher irreps (implemented in c3.py, c5.py variants).
+* Incorporate full-loop corrections to reduce uncertainties below 10%.
+* Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98), noting high computational costs for VQC rentals which may require additional funding.
+* Benchmark against string theory/LQG simulations (target 20% faster convergence).
+
+## Phase 3: Validation and Applications (Future)
+
+* Compare predictions with LISA/PTA data for GW validation.
+* Collaborate on lattice AEISA with Monte Carlo renormalization.
+* Explore IIT emergent metrics and collider anomalies (FCC integration).
+* Release v1.0 with open-source datasets and tutorials. 
+
+Timeline: Phase 2 target completion by ????, subject to securing university grants and computational resources for VQC costs; Phase 3 initiation in Q3 2026 or later, contingent on successful publication outcomes and funding availability. We encourage community contributions to accelerate progress!
+
+Based on peer feedback, temporarily terminate this project, waiting for reasonable experimental data to continue, thank the reviewers for their efforts.(https://github.com/csoftxyz/RIA_EISA/issues).*
 ## Current Status
 - **Version**: 0.2 (Beta release).
 - **Last Update**: August 18, 2025.
