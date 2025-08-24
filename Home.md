@@ -33,7 +33,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 
 ## Phase 2: Extensions and Optimizations (In Progress, Pending Experimental Data)
 
-* "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain significant support, eliminating ~50% of alternative models, though further exclusion of remaining candidates (e.g., geometric models) would require LHC and other experiments. We continue monitoring arXiv for NANOGrav publications!"
+* "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain support, though further exclusion of remaining candidates (e.g., geometric models) would require LHC and other experiments. We continue monitoring arXiv for NANOGrav publications!"
 * Extend to 128x128 matrices for higher irreps (implemented in c3.py, c5.py variants).
 * Incorporate full-loop corrections to reduce uncertainties below 10%.
 * Add NISQ VQC implementations for real quantum hardware testing (fidelity >0.98), noting high computational costs for VQC rentals which may require additional funding.
