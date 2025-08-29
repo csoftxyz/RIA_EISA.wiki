@@ -32,7 +32,7 @@ For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/m
 * Achieve key metrics: entropy reduction ~40.2%, GW tuning, mass hierarchies, Hubble resolution, algebraic closure, universe modeling, and CMB inverse fitting.
 
 ## Phase 2: Extensions and Optimizations (In Progress, Pending Experimental Data)
-
+* [Parameter Fitting in the EISA-RIA Framework](Parameter_Fitting.md): Explains superalgebra structure and generators.
 * "If the 2025 update (e.g., the full-year dataset) reveals these 3+ features (non-monotonic spectrum + transients + multi-messenger signals), our model would gain support. We continue monitoring arXiv for NANOGrav publications!"
 * Extend to 128x128 matrices for higher irreps (implemented in c3.py, c5.py variants).
 * Incorporate full-loop corrections to reduce uncertainties below 10%.
