@@ -1,4 +1,7 @@
 # Welcome to the RIA_EISA Wiki!
+Categorical Formalization of Recursive String-Inspired
+Symmetries: A First-Principles Approach to Quantum Field
+Dynamics & Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics
 ![Image](https://github.com/user-attachments/assets/866c3ebc-a45c-48af-aa74-eb48efbfb236)
 This wiki serves as the central hub for the RIA_EISA project, documenting the **Extended Integrated Symmetry Algebra (EISA)** with **Recursive Info-Algebra (RIA)** framework. Here, you will find detailed explanations, development roadmaps, current status updates, and resources to contribute to or reproduce our simulations. The project explores quantum field dynamics through an effective field theory (EFT) model, validated via PyTorch simulations, as detailed in the manuscript *"Recursive Algebra in Extended Integrated Symmetry: An Effective Framework for Quantum Field Dynamics"* (LaTeX source: 71a8b.tex).
 - **Contact**: [csoft@hotmail.com](mailto:csoft@hotmail.com), [csoft@live.cn](mailto:csoft@live.cn)
