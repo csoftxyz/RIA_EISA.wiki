@@ -27,6 +27,7 @@ RIA_EISA is an open-source repository implementing seven PyTorch simulations to 
   - c5.py: Superalgebra verification (residuals <1e-10) and Bayesian analysis (~2.3 factor).
   - c6.py: Universe simulator on 64x64 grid (avg α ~0.0073 ±0.0000, <1% CODATA).
   - c7.py: CMB power spectrum analysis (fits Planck TT, κ≈0.31, n≈7, A_v≈2.1×10^{-9}, χ²/dof~1.1).
+  - z3_algebra_verify.py The full set of graded Jacobi identities is verified analytically in low dimensions and numerically in a faithful 19-dimensional matrix representation, with residuals ≤ 8 × 10−13 over 107 random tests.
 - **Applications**: Predicts observables like fractal masses (~1.618), CMB deviations (~10^{-7}), and multi-messenger signals for PTA/LISA.
 For quick start, see the [README.md](https://github.com/csoftxyz/RIA_EISA/blob/main/README.md) in the main repository.
 # Roadmap
