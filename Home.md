@@ -6,7 +6,7 @@ Welcome to the wiki for the **RIA-EISA Simulation Repository** — a comprehensi
 
 This project proposes a finite-dimensional (19D: 12+4+3) ℤ₃-graded algebraic structure from which key Standard Model parameters, gravitational constant, cosmological constant, black-hole entropy scaling, and vacuum entanglement properties emerge as representation-theoretic invariants — with **zero free parameters**.
 
-### Wikipedia-Style Page: The 12+4+3 Z₃-Graded Lie Superalgebra Framework
+### Wikipedia Page: The 12+4+3 Z₃-Graded Lie Superalgebra Framework
 
 **Author's Note (Yuxuan Zhang)**
 
@@ -18,7 +18,7 @@ The framework is currently under review / in press in *Universe* (Manuscript ID:
 
 - **Preprint Version**: Zhang et al. (Preprints 2025; DOI: 10.20944/preprints202512.2527.v1; PDF: https://www.preprints.org/manuscript/202512.2527/v1/download)
 
-Verification code, including the key lattice generation and Weinberg angle derivation, is openly available on GitHub: https://github.com/csoftxyz/RIA_EISA (primary script: z3_lattice_1.py).
+Verification code, including the key lattice generation and Weinberg angle derivation, is openly available on GitHub: https://github.com/csoftxyz/RIA_EISA (primary script: z3_lattice_1.py z3_lattice.py).
 
 #### Frequently Asked Questions (FAQ)
 
