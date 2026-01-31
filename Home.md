@@ -14,7 +14,7 @@ This page provides an objective overview and FAQ for the 12+4+3 Z₃-graded Lie 
 
 This computational model constructs a self-consistent discrete algebraic structure from pure ℤ₃ triality symmetry. It spontaneously generates numerical alignments with observed particle physics parameters (gauge unification, fermion mass hierarchies, etc.). Whether these reflect deep properties of the actual universe remains an open scientific question, subject to further theoretical refinement and experimental testing. The correspondences achieved are highly suggestive and invite continued exploration.
 
-The framework is currently under review / in press in *Universe* (Manuscript ID: universe-4095403; expected 2026, Volume 1).  
+The framework is currently under review / in press in *XXX* .  
 - **Preprint Version**: Zhang et al. (Preprints 2025; DOI: 10.20944/preprints202512.2527.v2; PDF: https://www.preprints.org/manuscript/202512.2527/v2/download)
 
 Verification code, including the key lattice generation and Weinberg angle derivation, is openly available on GitHub: https://github.com/csoftxyz/RIA_EISA (primary scripts: z3_lattice_1.py, z3_lattice.py, z3_mass_6.py).
