@@ -27,6 +27,32 @@ These intriguing coincidences are presented cautiously as mathematical serendipi
 
 Verification code for lattice vector selection and mass scaling is included in the repository (primary script: `z3_mass_6.py`).
 
+
+1. Phase Locking Verification (Clean Central Region)
+File: Z3_Phase_Locking_Clean.png
+After removing low-frequency background (24h dipole and 12h quadrupole) and excluding filter edge artifacts, the IceCube measured modulation (black solid line) shows strong alignment with the Z3 theoretical prediction (red dashed line) in the central 4h–20h sidereal time window.
+Correlation coefficient in the clean region: 0.861
+This indicates that the 6-hour signal is not only present in frequency but also phase-locked to the geometric scanning of the 44-vector lattice.
+<img width="3567" height="1771" alt="Z3_Phase_Locking_Clean" src="https://github.com/user-attachments/assets/729ceaff-d8d7-4be5-9789-cf0291a0ae9c" />
+
+2. IceCube Power Spectrum
+File: Z3_IceCube_Spectrum_V2.png
+Fourier analysis of the IceCube IC86 Stokes Q/U polarization data reveals a suggestive excess at the 4th harmonic (exactly 6-hour period), marked in red. This frequency matches the Rank-4 tensor modulation predicted by the Z3 44-vector lattice.
+The green and orange bars represent the well-known 24h dipole and 12h quadrupole.
+The red bar at harmonic 4 is the primary feature of interest.
+<img width="3000" height="1800" alt="Z3_IceCube_Spectrum_V2" src="https://github.com/user-attachments/assets/9ead4d33-25f2-454b-bd75-63e7bfb6a80b" />
+
+
+3. Predicted Hubble Anisotropy Sky Map
+File: Z3_Hubble_Skymap.png
+Using the optimized lattice orientation derived from IceCube phase alignment, this full-sky Mollweide projection shows the predicted directional dependence of the cosmic expansion rate (δH/H₀) based on the geometric factor η(̂n).
+Red regions: formally higher geometric transparency
+Blue regions: formally lower transparency
+This map is presented strictly as a mathematical illustration of possible anisotropic structure arising from the discrete lattice. No direct observational claim is made.
+<img width="3321" height="1751" alt="Z3_Hubble_Skymap" src="https://github.com/user-attachments/assets/ba20497b-ee7f-43b7-8a0d-fee8b7a8b221" />
+
+
+
 #### Frequently Asked Questions (FAQ)
 This FAQ addresses common questions and potential criticisms regarding the emergent 44-vector vacuum lattice and its derivation of key Standard Model parameters. The framework is based on a finite-dimensional Z₃-graded Lie superalgebra g = g₀ ⊕ g₁ ⊕ g₂ (dimensions 12+4+3) with rigorous closure and triality symmetry.
 #### 1. Is the match of sin²θ_W ≈ 0.25 (11/44 ratio) merely numerology or coincidence?
