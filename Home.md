@@ -108,8 +108,7 @@ All scripts are designed for immediate execution (Python 3 + NumPy/SymPy). They 
 The current Z₃-graded framework evolved from earlier explorations:
 - **Foundational Proceedings Paper**
   **Title**: Towards a Unified Framework of Transient Quantum Dynamics Integrating Graviton Models with Cosmic Phase Transitions and Observational Verifications
-  **Conference**: SPIE QOFT 2024
-  **Link**: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13705/1370524/Towards-a-unified-framework-of-transient-quantum-dynamics--integrating/10.1177/12.3070369.short
+
 - **Early EISA Preprint Series**
   v1: https://www.preprints.org/manuscript/202507.2681/v4
   v7 (major refinement): https://www.preprints.org/manuscript/202507.2681/v7
